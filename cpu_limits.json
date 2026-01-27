@@ -8,7 +8,13 @@
         3
       ],
       "priority": "Normal"
+    },
+    "msert.exe": {
+      "cpu_limit": 12.5,
+      "cores": [
+        0
+      ]
     }
   },
-  "last_updated": "2026-01-19T20:40:08.540234"
+  "last_updated": "2026-01-27T21:46:11.937662"
 }
